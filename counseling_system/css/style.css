@@ -1,0 +1,59 @@
+/* Body background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(to bottom right, #e0f7fa, #f1f8e9, #ffffff);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* Cards */
+.card {
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    background-color: #ffffff; /* white inside card */
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+/* Card Header */
+.card-header {
+    border-radius: 15px 15px 0 0;
+    background-color: #26c6da; /* calm teal accent */
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+/* Buttons */
+.btn-success {
+    background-color: #26c6da; /* teal accent */
+    border: none;
+    transition: background 0.3s;
+}
+
+.btn-success:hover {
+    background-color: #00acc1;
+}
+
+/* Footer */
+footer {
+    background-color: #f8f9fa;
+    color: #555;
+}
+
+/* Links */
+a {
+    color: #00796b;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #004d40;
+    text-decoration: underline;
+}
+
